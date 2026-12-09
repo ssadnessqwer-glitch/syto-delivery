@@ -1,0 +1,32 @@
+{
+  "name": "syto-food-delivery",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Сыто — учебный сервис доставки еды",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "db:generate": "prisma generate",
+    "db:migrate": "prisma migrate deploy",
+    "db:seed": "node prisma/seed.js",
+    "setup:local": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/start-local.ps1 -SetupOnly",
+    "start:local": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/start-local.ps1",
+    "test": "node --test",
+    "build": "node scripts/build-cloud.mjs"
+  },
+  "dependencies": {
+    "@prisma/client": "6.19.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "prisma": "6.19.0"
+  }
+}

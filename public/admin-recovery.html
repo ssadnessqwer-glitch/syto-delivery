@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <meta name="robots" content="noindex">
+    <title>Восстановление доступа — Сыто</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/admin-recovery.js" defer></script>
+  </head>
+  <body>
+    <main style="width: min(100% - 2rem, 28rem); margin: 4rem auto">
+      <h1>Восстановление доступа</h1>
+      <p id="recovery-status" role="status">Откройте полученную ссылку восстановления.</p>
+      <form id="recovery-form" class="form" hidden>
+        <label>Почта администратора
+          <input name="email" type="email" autocomplete="username" maxlength="254" required>
+        </label>
+        <label>Новый пароль
+          <input name="password" type="password" autocomplete="new-password" minlength="12" maxlength="128" required>
+        </label>
+        <label>Повторите пароль
+          <input name="confirmation" type="password" autocomplete="new-password" minlength="12" maxlength="128" required>
+        </label>
+        <button type="submit" class="button button-primary">Сохранить данные входа</button>
+      </form>
+      <p><a href="/">Вернуться в «Сыто»</a></p>
+    </main>
+  </body>
+</html>

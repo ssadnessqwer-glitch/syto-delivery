@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf7ef">
+  <meta name="description" content="Сыто — доставка еды по Алматы. Блюда европейской и азиатской кухни, чай, кофе и холодные напитки.">
+  <title>Сыто — доставка еды в Алматы</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body id="top">
+  <svg xmlns="http://www.w3.org/2000/svg" class="icon-library" aria-hidden="true">
+    <symbol id="i-bowl" viewBox="0 0 24 24"><path d="M3 11h18a9 9 0 0 1-18 0ZM8 20h8M8 7c0-1.5 2-1.5 2-3m3 3c0-1.5 2-1.5 2-3m3 3c0-1.5 2-1.5 2-3"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l2 13H3L5 8Zm4 2V6a3 3 0 0 1 6 0v4"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 21v-2a5 5 0 0 1 5-5h5a5 5 0 0 1 5 5v2"/></symbol>
+    <symbol id="i-cup" viewBox="0 0 24 24"><path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8Zm13 1h2a2.5 2.5 0 0 1 0 5h-2M3 21h16M8 5V3m5 2V3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.7" cy="10.7" r="5.7"/><path d="m15 15 4.5 4.5"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="5" y="5" width="5" height="5" rx="1"/><rect x="14" y="5" width="5" height="5" rx="1"/><rect x="5" y="14" width="5" height="5" rx="1"/><rect x="14" y="14" width="5" height="5" rx="1"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M7 3h10a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Zm4 14h2"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#menu">Перейти к меню</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a href="#top" class="brand" aria-label="Сыто, на главную">
+        <span class="brand-symbol"><svg class="icon" aria-hidden="true"><use href="#i-bowl"/></svg></span>
+        <span>сыто<span class="brand-dot">.</span></span>
+      </a>
+      <span class="header-location"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Алматы</span>
+      <nav aria-label="Основная навигация">
+        <a href="#menu">Меню</a>
+        <a href="#delivery">Доставка</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="button button-neutral account-button" id="account-button">
+          <svg class="icon" aria-hidden="true"><use href="#i-user"/></svg><span id="account-label">Войти</span>
+        </button>
+        <button type="button" class="button button-primary cart-button" id="cart-button">
+          <svg class="icon" aria-hidden="true"><use href="#i-bag"/></svg><span class="cart-label">Корзина</span><span id="cart-count" class="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="hero-meta"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>Доставка по Алматы за 35–55 мин</p>
+        <h1 id="hero-title">Всё вкусное<br>едет к вам<span>.</span></h1>
+        <p class="hero-description">Бургеры, пицца, блюда Европы и Азии. К обеду или просто так — чай, кофе и домашние лимонады.</p>
+        <div class="hero-actions">
+          <a class="button button-primary hero-action" href="#menu" data-menu-link="all">Посмотреть меню</a>
+          <a class="button hero-secondary" href="#menu" data-menu-link="drinks"><svg class="icon" aria-hidden="true"><use href="#i-cup"/></svg>К напиткам</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true"><img src="/assets/hero.webp" alt="" fetchpriority="high"></div>
+    </section>
+
+    <section class="menu-section" id="menu" aria-labelledby="menu-title">
+      <div class="section-heading">
+        <div>
+          <h2 id="menu-title">Меню</h2>
+        </div>
+        <label class="search-field">
+          <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+          <span class="sr-only">Поиск по меню</span>
+          <input type="search" id="menu-search" placeholder="Найти блюдо или напиток" autocomplete="off">
+        </label>
+      </div>
+      <div class="menu-controls" id="menu-controls" hidden>
+        <div class="menu-controls-top">
+          <div class="menu-collections" id="menu-collections" role="group" aria-label="Разделы меню">
+            <button type="button" class="menu-collection" data-collection="all" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg>Всё меню</button>
+            <button type="button" class="menu-collection" data-collection="food" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-bowl"/></svg>Блюда</button>
+            <button type="button" class="menu-collection" data-collection="drinks" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-cup"/></svg>Напитки</button>
+          </div>
+          <span class="menu-total" id="menu-total" role="status"></span>
+        </div>
+        <div id="categories" class="categories" role="group" aria-label="Категории меню"></div>
+      </div>
+      <p id="menu-status" class="menu-status" role="status">Загружаем меню…</p>
+      <div id="dish-grid" class="menu-results"></div>
+      <noscript><p class="empty-state">Включите JavaScript, чтобы посмотреть меню и оформить заказ.</p></noscript>
+    </section>
+
+    <section class="delivery-section" id="delivery" aria-labelledby="delivery-title">
+      <div class="delivery-intro">
+        <h2 id="delivery-title">Доставка</h2>
+        <p>Привезём ваш заказ по Алматы.</p>
+      </div>
+      <div class="delivery-details">
+        <div class="delivery-detail"><span class="detail-icon"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span><div><h3>35–55 минут</h3><p>Готовим сразу после оформления заказа.</p></div></div>
+        <div class="delivery-detail"><span class="detail-icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span><div><h3>По Алматы</h3><p>Укажите улицу и номер дома в корзине.</p></div></div>
+        <div class="delivery-detail"><span class="detail-icon"><svg class="icon" aria-hidden="true"><use href="#i-bag"/></svg></span><div><h3>690 ₸ за доставку</h3><p>Бесплатно от 6 500 ₸. Оплата при получении.</p></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a href="#top" class="brand" aria-label="Сыто, на главную">
+        <span class="brand-symbol"><svg class="icon" aria-hidden="true"><use href="#i-bowl"/></svg></span>
+        <span>сыто<span class="brand-dot">.</span></span>
+      </a>
+      <p>Доставка еды · Алматы</p>
+      <a class="footer-menu" href="#menu">К меню</a>
+    </div>
+  </footer>
+
+  <dialog class="dialog drawer" id="cart-dialog" aria-labelledby="cart-title">
+    <div class="dialog-head">
+      <h2 id="cart-title">Корзина</h2>
+      <form method="dialog"><button class="icon-button" type="submit" aria-label="Закрыть корзину"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></form>
+    </div>
+    <div id="cart-content" class="dialog-body drawer-body"></div>
+  </dialog>
+
+  <dialog class="dialog account-dialog" id="account-dialog" aria-labelledby="account-title">
+    <div class="dialog-head">
+      <h2 id="account-title">Аккаунт</h2>
+      <form method="dialog"><button class="icon-button" type="submit" aria-label="Закрыть аккаунт"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></form>
+    </div>
+    <div id="account-content" class="dialog-body"></div>
+  </dialog>
+
+  <dialog class="dialog admin-dialog" id="admin-dialog" aria-labelledby="admin-title">
+    <div class="dialog-head">
+      <h2 id="admin-title">Управление</h2>
+      <form method="dialog"><button class="icon-button" type="submit" aria-label="Закрыть панель управления"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></form>
+    </div>
+    <div id="admin-content" class="dialog-body"></div>
+  </dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
