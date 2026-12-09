@@ -8,6 +8,8 @@ services:
     startCommand: npm run db:migrate && npm start
     healthCheckPath: /api/categories
     autoDeployTrigger: off
+    domains:
+      - sytodelivery.com
     envVars:
       - key: NODE_VERSION
         value: 24.22.1
